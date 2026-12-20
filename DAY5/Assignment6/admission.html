@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+    <div class="brand">
+    <div class="logo-circle">
+      <img src="images/sunbeamlogo.jpg" alt="Logo" class="logo">
+    </div>
+    <div class="brand-text">
+      <h1>Sunbeam Infotech</h1>
+      <p>Engineering careers through technology</p>
+    </div>
+  </div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="admission.html">Admission</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content" >
+    <h1 class="hero-title">Explore our courses</h1>
+    <h3 class="hero-subtitle">Discover industry-ready programs designed to launch your IT career</h3>
+    <input type="search" placeholder="Search courses..." class="search-bar">
+    <a class="btn-primary" href="#enquiry">Search</a>
+
+  </div>
+</section>
+ <main class="container admission-layout">
+
+    <!-- Left Column: C-DAC Admission Milestones -->
+    <section class="milestones-section">
+      <h2>C-DAC Course Milestones</h2>
+      <p class="section-subtitle">Key steps and schedule for FEB and AUG admission cycles.</p>
+
+      <div class="table-wrapper">
+        <table class="milestone-table">
+          <thead>
+            <tr>
+              <th>Admission Stage &amp; Details</th>
+              <th>FEB Cycle</th>
+              <th>AUG Cycle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>1. Explore Courses</strong>
+                <p>Check eligibility, fees, and syllabus for PG-DAC, PG-DMC, PG-DESD, and PG-DBDA.</p>
+              </td>
+              <td>June</td>
+              <td>January</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>2. Prepare for Entrance (C-CAT)</strong>
+                <p>Join Sunbeam Pre-CAT batches or prepare using C-DAC recommended books.</p>
+              </td>
+              <td>August</td>
+              <td>February</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>3. Appear for C-CAT Exam</strong>
+                <p>Take the nationwide Common Admission Test at your allotted center.</p>
+              </td>
+              <td>Nov – Dec</td>
+              <td>May – June</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>4. Results &amp; Center Choice</strong>
+                <p>View C-CAT rank and fill course/training center preferences online.</p>
+              </td>
+              <td>January</td>
+              <td>July</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>5. Confirm Admission</strong>
+                <p>Pay the initial installment fee to lock your seat and begin orientation.</p>
+              </td>
+              <td>February</td>
+              <td>August</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Right Column: Online Admission / Registration Form -->
+    <aside class="form-section">
+      <div class="form-card">
+        <h2>Online Registration</h2>
+        <p class="form-subtitle">Fill in your details to apply for upcoming batches.</p>
+
+        <form action="#" method="POST" class="admission-form">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Mobile Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+          </div>
+
+          <div class="form-group">
+            <label for="course">Select Course *</label>
+            <select id="course" name="course" required>
+              <option value="">-- Choose a Program --</option>
+              <option value="pg-dac">PG-DAC (Advanced Computing)</option>
+              <option value="pg-dmc">PG-DMC (Mobile Computing)</option>
+              <option value="pg-desd">PG-DESD (Embedded Systems)</option>
+              <option value="pg-dbda">PG-DBDA (Big Data Analytics)</option>
+              <option value="pre-cat">Pre-CAT Preparatory Batch</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="campus">Preferred Campus *</label>
+            <select id="campus" name="campus" required>
+              <option value="">-- Select Campus --</option>
+              <option value="hinjawadi">Pune - Hinjawadi</option>
+              <option value="marketyard">Pune - Market Yard</option>
+              <option value="karad">Karad</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="qualification">Highest Qualification</label>
+            <input type="text" id="qualification" name="qualification" placeholder="e.g., B.E. / B.Tech / MCA / B.Sc" />
+          </div>
+
+          <button type="submit" class="btn-submit">Submit Application</button>
+        </form>
+      </div>
+    </aside>
+
+  </main>
+    
+</body>
+</html>

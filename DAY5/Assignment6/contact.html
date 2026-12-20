@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header class="navbar">
+  <div class="brand">
+    <div class="logo-circle">
+      <img src="images/sunbeamlogo.jpg" alt="Logo" class="logo">
+    </div>
+    <div class="brand-text">
+      <h1>Sunbeam Infotech</h1>
+      <p>Engineering careers through technology</p>
+    </div>
+  </div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="admission.html">Admission</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content" >
+    <h3 class="hero-subtitle">About Us</h3>
+    <h1 class="hero-title">Sunbeam Institute of Information Technology</h1>
+    <p class="hero-subtitle">Empowering careers in technology since 1998. A trusted name in professional IT education across Maharashtra.</p>
+  </div>
+</section>
+<section class="contact-section">
+    <div class="container contact-layout">
+
+      <!-- Left Column: Info Cards & Office Hours -->
+      <div class="contact-left">
+
+        <!-- Phone Card -->
+        <div class="info-card">
+          <div class="icon-box">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="info-details">
+            <span class="info-label">PHONE</span>
+            <p class="info-main">+91 82828 29806</p>
+            <p class="info-sub">Mon–Fri: 9am–6pm, Sat: 9am–5pm, Sun: Closed</p>
+          </div>
+        </div>
+
+        <!-- Email Card -->
+        <div class="info-card">
+          <div class="icon-box">
+            <i class="fa-regular fa-envelope"></i>
+          </div>
+          <div class="info-details">
+            <span class="info-label">EMAIL</span>
+            <p class="info-main">siit@sunbeaminfo.com</p>
+            <p class="info-sub">We reply within 24 hours</p>
+          </div>
+        </div>
+
+        <!-- Head Office Card -->
+        <div class="info-card">
+          <div class="icon-box">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="info-details">
+            <span class="info-label">HEAD OFFICE</span>
+            <p class="info-main">Pune, Maharashtra, India</p>
+            <p class="info-sub">Multiple branches across Maharashtra</p>
+          </div>
+        </div>
+
+        <!-- Blue Office Hours Card -->
+        <div class="office-hours-card">
+          <h3 class="hours-title">
+            <i class="fa-regular fa-clock"></i> Office Hours
+          </h3>
+          <ul class="hours-list">
+            <li>
+              <span>Monday – Friday</span>
+              <strong>9:00 AM – 6:00 PM</strong>
+            </li>
+            <li>
+              <span>Saturday</span>
+              <strong>9:00 AM – 5:00 PM</strong>
+            </li>
+            <li>
+              <span>Sunday</span>
+              <span class="closed-text">Closed</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Send us a Message Form -->
+      <div class="contact-right">
+        <div class="form-card">
+          <h2 class="form-title">Send us a Message</h2>
+          <p class="form-subtitle">We typically respond within a few hours on business days.</p>
+
+          <form action="#" method="POST" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name">Full Name <span class="required">*</span></label>
+                <input type="text" id="full-name" name="full-name" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject <span class="required">*</span></label>
+                <select id="subject" name="subject" required>
+                  <option value="" disabled selected>Select a subject</option>
+                  <option value="admission">Course Admission</option>
+                  <option value="fees">Fee Structure</option>
+                  <option value="general">General Inquiry</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="course">Course (Optional)</label>
+                <select id="course" name="course">
+                  <option value="" selected>Select a course</option>
+                  <option value="pgcp-ac">PGCP in AC</option>
+                  <option value="pgcp-mc">PGCP in MC</option>
+                  <option value="pgcp-esd">PGCP in ESD</option>
+                  <option value="pgcp-bda">PGCP in BDA</option>
+                  <option value="pgcp-itiss">PGCP in ITISS</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help you..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <i class="fa-regular fa-paper-plane"></i> Send Message
+            </button>
+
+            <p class="privacy-note">Your information is safe with us. We never share your data.</p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <footer id="contact" class="footer">
+    <h3>Sunbeam Infotech</h3>
+    <p>Address: Pune, Maharashtra, India</p>
+    <p>Email: info@sunbeaminfo.in</p>
+    <p>Phone: +91 20 2440 3095</p>
+
+    <div class="footer-bottom">
+      &copy; 2026 Sunbeam Infotech. All Rights Reserved.
+    </div>
+  </footer>
+</body>
+</html>
